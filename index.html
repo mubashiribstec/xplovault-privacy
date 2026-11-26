@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>XploVault Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; --bg: #ffffff; --fg: #1e293b; --muted: #64748b; --line: #e2e8f0; --accent: #2563eb; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #020617; --fg: #f1f5f9; --muted: #94a3b8; --line: #1e293b; --accent: #60a5fa; } }
+  body { background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; margin: 0; padding: 24px 16px 48px; }
+  main { max-width: 760px; margin: 0 auto; }
+  h1 { font-size: 1.8rem; margin: 0 0 8px; }
+  h2 { font-size: 1.2rem; margin: 32px 0 8px; padding-top: 8px; border-top: 1px solid var(--line); }
+  .meta { color: var(--muted); font-size: 0.9rem; margin: 0 0 24px; }
+  a { color: var(--accent); }
+  li { margin: 6px 0; }
+  .table-wrap { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.92rem; }
+  th, td { text-align: left; vertical-align: top; padding: 8px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; }
+  code { font-size: 0.9em; }
+</style>
+</head>
+<body>
+<main>
+<h1>XploVault Privacy Policy</h1>
+<p class="meta">Effective date: 25 November 2026 &middot; App: XploVault (<code>com.xplovault.app</code>) for Android &middot; Contact: <a href="mailto:contact@xplosole.com">contact@xplosole.com</a></p>
+
+<h2 id="in-short">In short</h2>
+<ul>
+  <li>XploVault has <strong>no server, no account and no sign-in</strong>. The developer does not receive, collect, store or sell any of your data.</li>
+  <li><strong>No ads, no analytics and no tracking</strong> of any kind are built into the app.</li>
+  <li>Everything you keep in the vault stays <strong>on your phone</strong>, encrypted, in storage that only XploVault can access.</li>
+  <li>A few optional features talk to Google services. They are listed in full under <a href="#leaves-device">What leaves your device</a>.</li>
+</ul>
+
+<h2 id="stores">What the app stores, and where</h2>
+<p>All of the following stays on your device, in XploVault's private app storage. Other apps cannot read it, and it is encrypted with AES-256-GCM under a key held in the Android Keystore:</p>
+<ul>
+  <li>Keychain entries (sites, usernames, passwords, notes). Passwords are additionally encrypted under a key derived from your master PIN.</li>
+  <li>Wallet accounts, transactions, people and loans.</li>
+  <li>Document images you scan or import, and their titles.</li>
+  <li>Bill reminders and location reminders (including the places you choose).</li>
+  <li>Settings, including your master PIN.</li>
+  <li>Intruder photos, only if you switch this on (see <a href="#camera">Camera</a>).</li>
+</ul>
+<p><strong>Crash logs.</strong> If the app crashes, a text file describing the error is written to the app's private folder (<code>files/crashes</code>). It is never uploaded or sent anywhere.</p>
+
+<h2 id="leaves-device">What leaves your device</h2>
+<p>These are the only cases in which data leaves your phone. None of them goes to the developer. Google services use encrypted (HTTPS) connections; PC Link and phone-to-phone transfers stay between your own devices.</p>
+<ol>
+  <li><strong>Place search (Location reminders).</strong> XploVault itself sends nothing when you search for a place. It asks Android's built-in geocoder, a free part of the phone's system, to turn the name you typed into coordinates. On most phones that system service is provided by Google Play services and looks the name up online, under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>; only the search text is involved, never your location or vault data. There is no Google Maps or paid Google API in the app, and no API key. If you don't want to search by name, use &ldquo;Use my current location&rdquo; or type coordinates: nothing is looked up then. <strong>Places shared from Google Maps:</strong> when you share a place to XploVault, the app reads the coordinates from the shared text. If Google Maps only shared a short link (maps.app.goo.gl), XploVault opens that link once over HTTPS, the same as tapping it, to read the place&rsquo;s coordinates from the Google Maps address it leads to; nothing about you or your vault is sent. The &ldquo;Google Maps&rdquo; button just opens the Google Maps app.</li>
+  <li><strong>Google ML Kit (document scanner, &ldquo;Read text from image&rdquo; and QR scanning).</strong> Scanning and text recognition run on your phone; the text-recognition model is built into the app. Your images and the recognised text are not uploaded. Google states that ML Kit sends Google technical diagnostics: device model and OS version, app package name and version, a per-installation identifier, performance and error information, and API settings. Google says it uses these &ldquo;for diagnostics and usage analytics&rdquo; and does not pass them to third parties. The QR scanner used for phone-to-phone sharing is Google's code scanner, which runs inside Google Play services: the camera picture is processed on the phone and XploVault receives only the scanned code, so XploVault itself never gets camera access for this.</li>
+  <li><strong>Files you send yourself.</strong> PC Link and Direct Share let you move files between your phone (including an SD card or USB drive) and your own computer over your local Wi-Fi or the phone's hotspot. Phone to phone sends files you choose to another phone running XploVault over the same Wi-Fi, this phone's hotspot or Bluetooth (Google Nearby Connections, which may switch to a direct Wi-Fi link for speed). In every case files go directly between the two devices, not through any server; phone-to-phone transfers are also encrypted end to end with a one-time key that exists only in the QR code. Received files are saved in Download/XploVault on the receiving phone. Portable backups go only to the place you choose to save them. Documents you share go only to the app you pick in the share sheet.</li>
+</ol>
+<p>Location for reminders is read on the device through Google Play services; the app itself does not send your location anywhere.</p>
+
+<h2 id="does-not">What the app does not do</h2>
+<ul>
+  <li>It does not send any vault content (passwords, documents, wallet data, notes) to the developer or anyone else.</li>
+  <li>It does not contain advertising, analytics, crash-reporting or tracking SDKs.</li>
+  <li>It does not sell or share personal data with third parties.</li>
+  <li>It does not use your data for profiling or advertising.</li>
+</ul>
+
+<h2 id="permissions">Permissions and why they are used</h2>
+<p>Every permission is optional and is requested only when you first use the feature that needs it, never when the app starts. Before asking for all files access, background location or exact alarms, the app first explains why and lets you say no.</p>
+<div class="table-wrap">
+<table>
+  <tr><th>Permission</th><th>Used for</th><th>When it is requested</th></tr>
+  <tr><td>Biometrics</td><td>Unlocking with fingerprint or face, if you turn it on</td><td>Never prompted; used only if enabled in Settings</td></tr>
+  <tr><td>Camera</td><td>Intruder photo after 3 wrong PINs or 3 failed fingerprint attempts</td><td>When you turn on &ldquo;Intruder photo&rdquo; in Settings</td></tr>
+  <tr><td>Location (precise)</td><td>Choosing a place and checking where you are for location reminders; the place recorded with an intruder photo</td><td>When you open Location reminders</td></tr>
+  <tr><td>Location in the background (&ldquo;Allow all the time&rdquo;)</td><td>Alerting you when you arrive at a reminder's place while the app is closed</td><td>When you schedule your first location reminder</td></tr>
+  <tr><td>Notifications</td><td>Bill and location reminders</td><td>When you open Bills or Location reminders</td></tr>
+  <tr><td>Exact alarms</td><td>Delivering bill reminders on time</td><td>When you add a bill, if Android hasn't already allowed it</td></tr>
+  <tr><td>All files access (Android 11+) / storage (older Android)</td><td>PC Link and Direct Share, so your computer can browse and upload files on the phone's shared storage. The vault itself does not need it</td><td>When you first turn on PC Link or Direct Share</td></tr>
+  <tr><td>Nearby Wi-Fi devices</td><td>Starting the Direct Share hotspot; phone-to-phone sharing by hotspot or Bluetooth</td><td>When you first turn on Direct Share, or first send or receive by hotspot or Bluetooth</td></tr>
+  <tr><td>Nearby devices (Bluetooth, Android 12+)</td><td>Finding and connecting to the other phone for Bluetooth sharing</td><td>When you first send or receive by Bluetooth</td></tr>
+  <tr><td>Location (Android 12 and older)</td><td>Android requires it to find nearby devices for Bluetooth sharing and to connect two phones directly by hotspot (Wi-Fi Direct). XploVault does not read your location for this</td><td>When you first share by Bluetooth or hotspot</td></tr>
+  <tr><td>Storage (Android 9 and older)</td><td>Saving files received from another phone in Download/XploVault</td><td>When you first receive files</td></tr>
+  <tr><td>Internet</td><td>The local PC Link and phone-to-phone file transfers (on your own network)</td><td>Granted at install (no prompt)</td></tr>
+</table>
+</div>
+
+<h2 id="location">Location</h2>
+<p>XploVault uses your location only on the device: to show where you are when you create a location reminder, to let Android tell the app when you arrive at a reminder's place (geofencing), and to record roughly where an intruder photo was taken. With &ldquo;Allow all the time&rdquo;, XploVault receives location in the background only so that location reminders can alert you when the app is closed. Location is never sent to the developer.</p>
+
+<h2 id="camera">Camera</h2>
+<p>The camera is used only for the optional intruder photo, which is <strong>off by default</strong>. When on, the front camera takes a photo after three wrong PIN attempts, or after three fingerprint (or face) attempts in a row that don't match, together with the alarm. The photo is encrypted and stored in your vault's Documents, and you can delete it there.</p>
+
+<h2 id="deletion">Keeping and deleting your data</h2>
+<ul>
+  <li>You can delete any item inside the app.</li>
+  <li>Uninstalling XploVault, or using Android's <strong>Clear storage</strong> for the app, permanently deletes all of its data from your phone.</li>
+  <li>The developer holds no copy of your data, so there is nothing to request from us. Data that Google's services receive (see above) is handled under Google's policies.</li>
+</ul>
+
+<h2 id="security">Security</h2>
+<p>Vault data is encrypted at rest with AES-256-GCM under an Android Keystore key, kept in app-private storage, protected by your PIN or biometrics, and the app locks itself after 30 seconds in the background. Portable backups are encrypted with a password you choose. PC Link uses a random password for each session; because it runs over plain HTTP on your local network, use it only on networks you trust. Phone-to-phone transfers are encrypted and checked for tampering (AES-256-GCM) with a new key for every transfer, carried only in the QR code.</p>
+
+<h2 id="children">Children</h2>
+<p>XploVault is not directed at children under 13 and does not knowingly collect data from anyone.</p>
+
+<h2 id="changes">Changes</h2>
+<p>If this policy changes, the new version will be published at the same address with a new effective date, and the app will show the current version in Settings &rarr; Privacy Policy.</p>
+
+<h2 id="contact">Contact</h2>
+<p>Questions about this policy: <a href="mailto:contact@xplosole.com">contact@xplosole.com</a></p>
+</main>
+</body>
+</html>
