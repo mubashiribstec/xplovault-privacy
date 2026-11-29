@@ -41,7 +41,7 @@
   <li>Wallet accounts, transactions, people and loans.</li>
   <li>Document images you scan or import, and their titles.</li>
   <li>Bill reminders and location reminders (including the places you choose).</li>
-  <li>Settings, including your master PIN.</li>
+  <li>Settings, including your master PIN, and (if you chose &ldquo;Always allow&rdquo;) fingerprints of the sign-in tokens of computers you trust for PC Link.</li>
   <li>Intruder photos, only if you switch this on (see <a href="#camera">Camera</a>).</li>
 </ul>
 <p><strong>Crash logs.</strong> If the app crashes, a text file describing the error is written to the app's private folder (<code>files/crashes</code>). It is never uploaded or sent anywhere.</p>
@@ -72,7 +72,7 @@
   <tr><td>Camera</td><td>Intruder photo after 3 wrong PINs or 3 failed fingerprint attempts</td><td>When you turn on &ldquo;Intruder photo&rdquo; in Settings</td></tr>
   <tr><td>Location (precise)</td><td>Choosing a place and checking where you are for location reminders; the place recorded with an intruder photo</td><td>When you open Location reminders</td></tr>
   <tr><td>Location in the background (&ldquo;Allow all the time&rdquo;)</td><td>Alerting you when you arrive at a reminder's place while the app is closed</td><td>When you schedule your first location reminder</td></tr>
-  <tr><td>Notifications</td><td>Bill and location reminders</td><td>When you open Bills or Location reminders</td></tr>
+  <tr><td>Notifications</td><td>Bill and location reminders; the &ldquo;file sharing is on&rdquo; notification while PC Link, Direct Share or a phone-to-phone transfer runs</td><td>When you open Bills or Location reminders</td></tr>
   <tr><td>Exact alarms</td><td>Delivering bill reminders on time</td><td>When you add a bill, if Android hasn't already allowed it</td></tr>
   <tr><td>All files access (Android 11+) / storage (older Android)</td><td>PC Link and Direct Share, so your computer can browse and upload files on the phone's shared storage. The vault itself does not need it</td><td>When you first turn on PC Link or Direct Share</td></tr>
   <tr><td>Nearby Wi-Fi devices</td><td>Starting the Direct Share hotspot; phone-to-phone sharing by hotspot or Bluetooth</td><td>When you first turn on Direct Share, or first send or receive by hotspot or Bluetooth</td></tr>
@@ -97,7 +97,7 @@
 </ul>
 
 <h2 id="security">Security</h2>
-<p>Vault data is encrypted at rest with AES-256-GCM under an Android Keystore key, kept in app-private storage, protected by your PIN or biometrics, and the app locks itself after 30 seconds in the background. Portable backups are encrypted with a password you choose. PC Link uses a random password for each session; because it runs over plain HTTP on your local network, use it only on networks you trust. Phone-to-phone transfers are encrypted and checked for tampering (AES-256-GCM) with a new key for every transfer, carried only in the QR code.</p>
+<p>Vault data is encrypted at rest with AES-256-GCM under an Android Keystore key, kept in app-private storage, protected by your PIN or biometrics, and the app locks itself after 30 seconds in the background. Portable backups are encrypted with a password you choose. A computer signs in to PC Link or Direct Share by showing a one-time QR code that you scan and approve in XploVault (or with a random password shown on the phone for that session). If you choose &ldquo;Always allow&rdquo;, that browser gets a sign-in token valid for 90 days; the phone keeps only a fingerprint (hash) of it, and Settings &rarr; Trusted computers forgets them all. PC Link runs over plain HTTP on your local network, so use it only on networks you trust. While sharing is on, Android shows a notification with a Stop button, and the phone keeps Wi-Fi awake so transfers continue with the screen off. Phone-to-phone transfers are encrypted and checked for tampering (AES-256-GCM) with a new key for every transfer, carried only in the QR code.</p>
 
 <h2 id="children">Children</h2>
 <p>XploVault is not directed at children under 13 and does not knowingly collect data from anyone.</p>
